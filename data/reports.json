@@ -1,113 +1,5 @@
 [
     {
-        "institution": "한국은행",
-        "title": "[한국은행] 통화정책방향(2026.11.26) - 국문보도자료(2611).pdf",
-        "date": "2026-11-26",
-        "filename": "한국은행_770691eb.pdf",
-        "type": "PDF",
-        "url": "https://www.bok.or.kr/fileSrc/portal/56ff54d5a2984ad19d6740449e0b99f1/2/b17d422d138b43e2b2842ce41234aec4.pdf",
-        "downloaded_at": "2026-11-27 07:00:14"
-    },
-    {
-        "institution": "한국은행",
-        "title": "[한국은행] 통화정책방향(2026.11.26) - 참고자료(2611).pdf",
-        "date": "2026-11-26",
-        "filename": "한국은행_6fca5c82.pdf",
-        "type": "PDF",
-        "url": "https://www.bok.or.kr/fileSrc/portal/56ff54d5a2984ad19d6740449e0b99f1/4/4af62ce3adab41f4a1a59f40af1644c8.pdf",
-        "downloaded_at": "2026-11-27 07:00:15"
-    },
-    {
-        "institution": "금융감독원",
-        "title": "[금융감독원] 2026년 1~3분기 국내은행 영업실적(잠정) - 261126_(보도자료) 2026년 1~3분기 국내은행 영업실적(잠정).pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 565KB).pdf",
-        "date": "2026-11-27",
-        "filename": "금융감독원_aebc974e.pdf",
-        "type": "PDF",
-        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=c678816e85354ae0ac209aafdf99b6d2&fileSn=2&bbsId=",
-        "downloaded_at": "2026-11-27 07:01:09"
-    },
-    {
-        "institution": "금융감독원",
-        "title": "[금융감독원] 26.9월말 보험회사 대출채권 현황 - 261126_(보도자료) 26.9월말 보험회사 대출채권 현황.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 237KB).pdf",
-        "date": "2026-11-27",
-        "filename": "금융감독원_df2ec6a8.pdf",
-        "type": "PDF",
-        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=e7192e6e2e3e4e3299b1d3b5adeaa1af&fileSn=2&bbsId=",
-        "downloaded_at": "2026-11-27 07:01:15"
-    },
-    {
-        "institution": "금융감독원",
-        "title": "[금융감독원] 다음 미션만 성공하면 수익금이 2배 나만 아는 '꿀알바'가 아닌 '팀미션사기' 입니다. - 261126_(보도자료) 다음 미션만 성공하면 수익금이 2배 나만 아는 '꿀알바'가 아닌 '팀미션사기' 입니다..pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 1,504KB).pdf",
-        "date": "2026-11-26",
-        "filename": "금융감독원_632a989a.pdf",
-        "type": "PDF",
-        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=18a9cd7d1a094563a5f825f075a2824a&fileSn=2&bbsId=",
-        "downloaded_at": "2026-11-27 07:01:20"
-    },
-    {
-        "institution": "금융감독원",
-        "title": "[금융감독원] 금융에 이야기와 상상을 더하다 제21회 금융공모전 시상식 개최 - 261126_(보도자료) 금융에 이야기와 상상을 더하다 제21회 금융공모전 시상식 개최.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 840KB).pdf",
-        "date": "2026-11-26",
-        "filename": "금융감독원_ea075aae.pdf",
-        "type": "PDF",
-        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=f9071d5e27d84820974729e825fa50b2&fileSn=2&bbsId=",
-        "downloaded_at": "2026-11-27 07:01:25"
-    },
-    {
-        "institution": "금융감독원",
-        "title": "[금융감독원] 26년 부적격 유사투자자문업자 직권말소 처리 - 261127_(보도자료) 26년 부적격 유사투자자문업자 직권말소 처리.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 444KB).pdf",
-        "date": "2026-11-26",
-        "filename": "금융감독원_52e6b97c.pdf",
-        "type": "PDF",
-        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=7048b6230df94bbfa0e5de91987acf5d&fileSn=2&bbsId=",
-        "downloaded_at": "2026-11-27 07:01:31"
-    },
-    {
-        "institution": "금융감독원",
-        "title": "[금융감독원] 이용은 편리하게, 보호는 두텁게 선불전자지급수단을 개선하겠습니다. - 261126_(보도자료) 이용은 편리하게, 보호는 두텁게 선불전자지급수단을 개선하겠습니다..pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 322KB).pdf",
-        "date": "2026-11-26",
-        "filename": "금융감독원_a9bd8166.pdf",
-        "type": "PDF",
-        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=0f2dae1c67a44f5abb22c3fd410261fd&fileSn=2&bbsId=",
-        "downloaded_at": "2026-11-27 07:01:36"
-    },
-    {
-        "institution": "금융감독원",
-        "title": "[금융감독원] 보험 판매수수료의 과도한 경쟁을 억제하여 소비자의 보험료 부담을 낮추겠습니다. - 261126_(보도자료) 보험 판매수수료의 과도한 경쟁을 억제하여 소비자의 보험료 부담을 낮추겠습니다..pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 300KB).pdf",
-        "date": "2026-11-26",
-        "filename": "금융감독원_0517a538.pdf",
-        "type": "PDF",
-        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=2c1c35428aee40349f36ec7fb91a85a6&fileSn=2&bbsId=",
-        "downloaded_at": "2026-11-27 07:01:41"
-    },
-    {
-        "institution": "금융감독원",
-        "title": "[금융감독원] 포용금융 활성화를 위한 기획형 샌드박스 사업자 모집 개시 - 261126_(보도자료) 포용금융 활성화를 위한 기획형 샌드박스 사업자 모집 개시.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 318KB).pdf",
-        "date": "2026-11-26",
-        "filename": "금융감독원_faba81e2.pdf",
-        "type": "PDF",
-        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=148206fc1a6c474da29c448ac35e80d0&fileSn=2&bbsId=",
-        "downloaded_at": "2026-11-27 07:01:46"
-    },
-    {
-        "institution": "금융감독원",
-        "title": "[금융감독원] 건전성 규제 금융 공급 연체채권 관리체계를 종합적으로 정비해 일회성이 아닌 지속가능한 포용금융을 실현하겠습니다. - 261125_(보도자료) 건전성 규제 금융 공급 연체채권 관리체계를 종합적으로 정비해 일회성이 아닌 지속가능한 포용금융을 실현하겠습니다..pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 491KB).pdf",
-        "date": "2026-11-26",
-        "filename": "금융감독원_f926aa3a.pdf",
-        "type": "PDF",
-        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=a7f8907177ca40609c3beb0870ae37ba&fileSn=2&bbsId=",
-        "downloaded_at": "2026-11-27 07:01:52"
-    },
-    {
-        "institution": "금융감독원",
-        "title": "[금융감독원] 26.9말 국내은행 부실채권 현황(잠정) - 261125_(보도자료) 26.9말 국내은행 부실채권 현황(잠정).pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 552KB).pdf",
-        "date": "2026-11-26",
-        "filename": "금융감독원_1a710433.pdf",
-        "type": "PDF",
-        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=2316d0a267cf481b9c4ded887e367519&fileSn=2&bbsId=",
-        "downloaded_at": "2026-11-27 07:01:57"
-    },
-    {
         "institution": "산업연구원",
         "title": "[산업연구원] 한국 수출 1조 달러 시대 - 지속가능성 진단과 정책과제 - (산업연구원) 보고서 - 한국 수출 1조 달러 시대 - 지속가능성 진단과 정책과제.pdf",
         "date": "2026-11-27",
@@ -205,5 +97,95 @@
         "type": "PDF",
         "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=99251b69205345749c6ff6d84e54bb90&fileSn=2&bbsId=",
         "downloaded_at": "2026-12-01 07:01:38"
+    },
+    {
+        "institution": "금융감독원",
+        "title": "[금융감독원] 금융감독원, 대출성상품 판매대리,중개법인 내부통제 강화를 위한 워크숍 개최 - 261204_(보도자료) 금융감독원, 대출성상품 판매대리 중개법인 내부통제 강화를 위한 워크숍 개최.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 410KB).pdf",
+        "date": "2026-12-04",
+        "filename": "금융감독원_f22fbf56.pdf",
+        "type": "PDF",
+        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=abd58c2de6c3494e8212685010329d6b&fileSn=2&bbsId=",
+        "downloaded_at": "2026-12-05 07:00:51"
+    },
+    {
+        "institution": "금융감독원",
+        "title": "[금융감독원] 금융감독원-한국은행-기상청 공동 기후금융 컨퍼런스 개최 - 261204_(보도자료) 금융감독원-한국은행-기상청 공동 기후금융 컨퍼런스 개최.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 662KB).pdf",
+        "date": "2026-12-04",
+        "filename": "금융감독원_684c26b0.pdf",
+        "type": "PDF",
+        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=39e5fb65af60466ba59c512b6a23ba93&fileSn=2&bbsId=",
+        "downloaded_at": "2026-12-05 07:00:56"
+    },
+    {
+        "institution": "금융감독원",
+        "title": "[금융감독원] FSS 어린이 금융스쿨 8기 참가자를 모집합니다 - 261203_(보도자료) FSS 어린이 금융스쿨 8기 참가자를 모집합니다.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 615KB).pdf",
+        "date": "2026-12-04",
+        "filename": "금융감독원_5df2a676.pdf",
+        "type": "PDF",
+        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=9f1e133d699848789cecd341dd1a659e&fileSn=2&bbsId=",
+        "downloaded_at": "2026-12-05 07:01:02"
+    },
+    {
+        "institution": "금융감독원",
+        "title": "[금융감독원] 2026년 3분기 증권, 선물회사 영업실적 - 261203_(보도자료) 2026년 3분기 증권, 선물회사 영업실적.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 877KB).pdf",
+        "date": "2026-12-04",
+        "filename": "금융감독원_cc9f46e4.pdf",
+        "type": "PDF",
+        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=d76c4b52125849c4867bf41927d459a5&fileSn=2&bbsId=",
+        "downloaded_at": "2026-12-05 07:01:07"
+    },
+    {
+        "institution": "금융감독원",
+        "title": "[금융감독원] 금융권 장애인 고용 JOB아라 아이디어 챌린지 시상식 개최 - 261203_(보도자료) 금융권 장애인 고용 JOB아라 아이디어 챌린지 시상식 개최.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 325KB).pdf",
+        "date": "2026-12-03",
+        "filename": "금융감독원_3b7409ad.pdf",
+        "type": "PDF",
+        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=952b4214f70645238d7c1b2e400cbad2&fileSn=2&bbsId=",
+        "downloaded_at": "2026-12-05 07:01:12"
+    },
+    {
+        "institution": "금융감독원",
+        "title": "[금융감독원] 실손보험 백서 정책 토론회 개최 - 261203_(보도자료) 실손보험 백서 정책 토론회 개최.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 712KB).pdf",
+        "date": "2026-12-03",
+        "filename": "금융감독원_5d9661e2.pdf",
+        "type": "PDF",
+        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=d1b641dae10b441eab64e052acb17680&fileSn=2&bbsId=",
+        "downloaded_at": "2026-12-05 07:01:18"
+    },
+    {
+        "institution": "금융감독원",
+        "title": "[금융감독원] 2026년 가계금융복지조사 결과 - 261203_(보도자료) 2026년 가계금융복지조사 결과.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 4,206KB).pdf",
+        "date": "2026-12-03",
+        "filename": "금융감독원_0a9f280f.pdf",
+        "type": "PDF",
+        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=245b15d5484f45ffbf082180fafe1d99&fileSn=2&bbsId=",
+        "downloaded_at": "2026-12-05 07:01:23"
+    },
+    {
+        "institution": "금융감독원",
+        "title": "[금융감독원] 퇴직연금 IRP, 개설방식에 따라 수수료가 달라질 수 있습니다 - 261203_(보도자료) 퇴직연금 IRP, 개설방식에 따라 수수료가 달라질 수 있습니다.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 569KB).pdf",
+        "date": "2026-12-03",
+        "filename": "금융감독원_fe8088b1.pdf",
+        "type": "PDF",
+        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=eab533df11514501affabab07d87ea2e&fileSn=2&bbsId=",
+        "downloaded_at": "2026-12-05 07:01:29"
+    },
+    {
+        "institution": "금융감독원",
+        "title": "[금융감독원] 금융감독원, 해외 금융감독당국과 감독자협의체 개최 - 261202_(보도자료) 금융감독원, 해외 감독당국과의 감독자협의체 개최.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 388KB).pdf",
+        "date": "2026-12-03",
+        "filename": "금융감독원_f37d6aed.pdf",
+        "type": "PDF",
+        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=bd4f8716db8342999ae73c9c1dc9236a&fileSn=2&bbsId=",
+        "downloaded_at": "2026-12-05 07:01:34"
+    },
+    {
+        "institution": "금융감독원",
+        "title": "[금융감독원] 2026년 회계법인, 감사반 회계현안 설명회 개최 - 261202_(보도자료) 2026년 회계법인, 감사반 회계현안 설명회 개최.pdf\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t(파일크기_ 288KB).pdf",
+        "date": "2026-12-03",
+        "filename": "금융감독원_be05a621.pdf",
+        "type": "PDF",
+        "url": "https://www.fss.or.kr/fss/cmmn/file/fileDown.do?menuNo=200218&atchFileId=99ba8e2e4ca84a2b9e8205edc9a802f9&fileSn=2&bbsId=",
+        "downloaded_at": "2026-12-05 07:01:39"
     }
 ]
